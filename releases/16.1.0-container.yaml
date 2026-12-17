@@ -1,0 +1,10 @@
+distribution_type: 'container'
+container_release_tag: '16.1.0'
+project: 'usecase-ui-llm-adaptation'
+container_pull_registry: nexus3.onap.org:10003
+container_push_registry: nexus3.onap.org:10002
+log_dir: 'usecase-ui-llm-adaptation-maven-docker-stage-master/15'
+ref: 'af3e09237eff9f2e7293b2f488c07769b09fb866'
+containers:
+    - name: 'usecase-ui-llm-adaptation'
+      version: '16.0.1-STAGING-20261215T214534Z'
